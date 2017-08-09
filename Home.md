@@ -17,4 +17,4 @@
           sudo wget https://raw.githubusercontent.com/th3sys/transfixed/master/use_case/fix/FIX42.xml -P ~/fixtrader/fix/
           sudo wget https://raw.githubusercontent.com/th3sys/transfixed/master/use_case/fix/FIX44.xml -P ~/fixtrader/fix/
 
-5. Copy gain_config.ini into congif.ini and update account, username, SenderCompID and password
+5. Copy gain_config.ini into config.ini and update account, username, SenderCompID and password
