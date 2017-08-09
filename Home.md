@@ -34,3 +34,4 @@
            --runtime python2.7 \
            --timeout 30 \
            --memory-size 1024
+8. Using Amazon AWS Console add environment variables for email_address, aws_access_key_id and aws_secret_access_key (to generate SMTP credentials)
