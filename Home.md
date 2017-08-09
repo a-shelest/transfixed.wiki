@@ -9,3 +9,10 @@
 
           sudo pip install quickfix       
           sudo find / -name *quickfix* -exec cp {} ~/fixtrader/  \;
+4. Copy fix directory, gain_config.ini and lambdatrader.py from _https://github.com/th3sys/transfixed/tree/master/use_case_ into your release directory:
+
+          sudo mkdir ~/fixtrader/fix
+          sudo wget https://raw.githubusercontent.com/th3sys/transfixed/master/use_case/lambdatrader.py -P ~/fixtrader/
+          sudo wget https://raw.githubusercontent.com/th3sys/transfixed/master/use_case/gain_config.ini -P ~/fixtrader/
+          sudo wget https://raw.githubusercontent.com/th3sys/transfixed/master/use_case/fix/FIX42.xml -P ~/fixtrader/fix/
+          sudo wget https://raw.githubusercontent.com/th3sys/transfixed/master/use_case/fix/FIX44.xml -P ~/fixtrader/fix/
