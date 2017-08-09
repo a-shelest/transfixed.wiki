@@ -35,3 +35,7 @@
            --timeout 30 \
            --memory-size 1024
 8. Using Amazon AWS Console add environment variables for email_address, aws_access_key_id and aws_secret_access_key (to generate SMTP credentials)
+9. Using the scripts provided in https://github.com/th3sys/transfixed/blob/master/use_case/create_tables.py create Orders and Securities tables.
+10. Using the example scripts provided in push_items.py populate Securities table with your tradable securities.
+11. Add a DynamoDB insert trigger to the lambda function created earlier.
+12. Push an order into Orders table and confirm that lambda function executed the order and sent the report.
