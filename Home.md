@@ -20,5 +20,6 @@
 
 5. Copy gain_config.ini into config.ini and update account, username, SenderCompID and password
 6. Prepare package:
+
           cd fixtrader
           zip -r9 ~/fixtrader.zip *
