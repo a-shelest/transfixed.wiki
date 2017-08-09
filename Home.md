@@ -1,9 +1,10 @@
 # Lambda Trader - Use Case
 
 1. Create EC2 instance on Amazon AWS
-2. Install _transfixed_ into your release directory:
+2. Install _transfixed_ into your release directory and dependent libraries:
 
-          pip install -t ~/fixtrader transfixed
+          sudo pip install -t ~/fixtrader transfixed
+          sudo pip install -t ~/fixtrader trollius
 
 3. Find where _quickfix.so was installed and copy into your release directory as well:
 
@@ -18,3 +19,6 @@
           sudo wget https://raw.githubusercontent.com/th3sys/transfixed/master/use_case/fix/FIX44.xml -P ~/fixtrader/fix/
 
 5. Copy gain_config.ini into config.ini and update account, username, SenderCompID and password
+6. Prepare package:
+          cd fixtrader
+          zip -r9 ~/fixtrader.zip *
