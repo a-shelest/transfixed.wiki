@@ -23,3 +23,14 @@
 
           cd fixtrader
           zip -r9 ~/fixtrader.zip *
+7. Create lambda function:
+
+          aws lambda create-function \
+           --region us-east-1 \
+           --function-name FixTrader \
+           --zip-file fileb://fixtrader.zip \
+           --role arn:aws:iam::... \
+           --handler lambdatrader.lambda_handler \
+           --runtime python2.7 \
+           --timeout 30 \
+           --memory-size 1024
